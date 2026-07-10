@@ -57,6 +57,19 @@ Raw CSV Data
 | **Optimized SQL** | 6 analytical queries with ClickHouse-specific performance tuning |
 
 ## Quick Start
+## Pipeline in Action
+
+### All 3 DAGs Running Successfully
+![Airflow DAGs](screenshots/airflow_dags.png)
+
+### ClickHouse Query Output
+![ClickHouse Query](screenshots/clickhouse_query.png)
+
+### AI-Powered Data Quality Findings
+![AI Quality](screenshots/ai_quality.png)
+
+### Auto-Generated LLM-Ready Metadata Catalog
+![Metadata Catalog](screenshots/metadata_catalog.png)
 
 ### Prerequisites
 - Docker and Docker Compose
@@ -69,7 +82,7 @@ Raw CSV Data
 git clone https://github.com/stepm01/tesla-demand-pipeline.git
 cd tesla-demand-pipeline
 
-# Set your API key
+# Set your API
 cp .env.example .env
 # Edit .env and add your ANTHROPIC_API_KEY
 
